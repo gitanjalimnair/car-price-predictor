@@ -10,6 +10,12 @@ A Machine Learning web application that predicts the selling price of a used car
 - Responsive design
 - Deployed using Render
 
+<img width="1918" height="1013" alt="image" src="https://github.com/user-attachments/assets/2f2d9184-e0b5-45e8-92b7-67bc3226e36d" />
+<img width="1918" height="1015" alt="image" src="https://github.com/user-attachments/assets/edd46716-48c5-4ff9-876e-570e0bb7cbc2" />
+<img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/9bd13e8e-3410-4045-a8c6-6e11c763704a" />
+
+
+
 ## Tech Stack
 
 - Python
